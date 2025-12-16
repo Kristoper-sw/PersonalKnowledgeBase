@@ -1,0 +1,10 @@
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\ChatServiceApplication.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\client\RAGServiceClient.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\config\CorsConfig.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\controller\ChatController.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\controller\StreamingController.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\dto\ChatMessageRequest.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\dto\ChatSessionRequest.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\entity\ChatMessage.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\entity\ChatSession.java
+D:\Code\PersonalKnowledgeBase\backend\services\chat-service\src\main\java\com\pkb\chat\service\ChatService.java

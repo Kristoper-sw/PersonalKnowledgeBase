@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/agents/agent-coordinator/agent-coordinator.iml" filepath="$PROJECT_DIR$/agents/agent-coordinator/agent-coordinator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/agents/agents.iml" filepath="$PROJECT_DIR$/agents/agents.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ai-integration/ai-factory/ai-factory.iml" filepath="$PROJECT_DIR$/ai-integration/ai-factory/ai-factory.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ai-integration/ai-integration.iml" filepath="$PROJECT_DIR$/ai-integration/ai-integration.iml" />
+      <module fileurl="file://$PROJECT_DIR$/rag-engine/embedding-service/embedding-service.iml" filepath="$PROJECT_DIR$/rag-engine/embedding-service/embedding-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ai-integration/openai-client/openai-client.iml" filepath="$PROJECT_DIR$/ai-integration/openai-client/openai-client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/rag-engine/rag-engine.iml" filepath="$PROJECT_DIR$/rag-engine/rag-engine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/rag-engine/retrieval-service/retrieval-service.iml" filepath="$PROJECT_DIR$/rag-engine/retrieval-service/retrieval-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/rag-engine/vector-store/vector-store.iml" filepath="$PROJECT_DIR$/rag-engine/vector-store/vector-store.iml" />
+    </modules>
+  </component>
+</project>

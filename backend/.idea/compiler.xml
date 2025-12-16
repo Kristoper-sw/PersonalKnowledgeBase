@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="common-ai-client" />
+        <module name="embedding-agent-service" />
+        <module name="common-agent" />
+        <module name="knowledge-service" />
+        <module name="rag-agent-service" />
+        <module name="chat-service" />
+        <module name="user-service" />
+        <module name="common-mybatis" />
+        <module name="common-microservice" />
+        <module name="common-rocketmq" />
+        <module name="document-parser-service" />
+        <module name="document-analyzer-service" />
+        <module name="gateway" />
+        <module name="websocket-service" />
+        <module name="common-core" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="agent-coordinator" target="17" />
+      <module name="agents" target="17" />
+      <module name="ai-factory" target="17" />
+      <module name="ai-integration" target="17" />
+      <module name="embedding-service" target="17" />
+      <module name="openai-client" target="17" />
+      <module name="rag-engine" target="17" />
+      <module name="retrieval-service" target="17" />
+      <module name="temporal-workflow" target="17" />
+      <module name="vector-store" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

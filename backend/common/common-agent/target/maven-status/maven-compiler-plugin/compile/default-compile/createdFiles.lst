@@ -1,0 +1,9 @@
+com\pkb\common\agent\model\TaskRequest.class
+com\pkb\common\agent\model\AgentType.class
+com\pkb\common\agent\model\TaskPriority.class
+com\pkb\common\agent\model\TaskType.class
+com\pkb\common\agent\model\AgentMetrics.class
+com\pkb\common\agent\model\AgentStatus.class
+com\pkb\common\agent\model\AgentInfo.class
+com\pkb\common\agent\model\TaskStatus.class
+com\pkb\common\agent\model\TaskResult.class

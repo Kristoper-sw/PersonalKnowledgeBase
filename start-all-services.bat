@@ -1,0 +1,39 @@
+@echo off
+echo 启动AI个人知识库系统...
+
+echo 1. 启动基础设施服务...
+docker-compose up -d
+echo 等待基础设施服务启动完成...
+timeout /t 30 /nobreak > nul
+
+echo 2. 启动用户服务...
+start "用户服务" cmd /k "cd services/user-service && mvn spring-boot:run"
+
+echo 3. 启动知识服务...
+start "知识服务" cmd /k "cd services/knowledge-service && mvn spring-boot:run"
+
+echo 4. 启动聊天服务...
+start "聊天服务" cmd /k "cd services/chat-service && mvn spring-boot:run"
+
+echo 5. 启动WebSocket服务...
+start "WebSocket服务" cmd /k "cd services/websocket-service && mvn spring-boot:run"
+
+echo 6. 启动文档解析服务...
+start "文档解析服务" cmd /k "cd services/document-parser-service && mvn spring-boot:run"
+
+echo 7. 启动文档分析服务...
+start "文档分析服务" cmd /k "cd services/document-analyzer-service && mvn spring-boot:run"
+
+echo 8. 启动向量化服务...
+start "向量化服务" cmd /k "cd services/embedding-agent-service && mvn spring-boot:run"
+
+echo 9. 启动RAG问答服务...
+start "RAG问答服务" cmd /k "cd services/rag-agent-service && mvn spring-boot:run"
+
+echo 10. 启动API网关...
+start "API网关" cmd /k "cd gateway && mvn spring-boot:run"
+
+echo 所有服务启动完成！
+echo 请等待30-60秒让所有服务完全启动
+echo 然后访问 http://localhost:3000
+pause

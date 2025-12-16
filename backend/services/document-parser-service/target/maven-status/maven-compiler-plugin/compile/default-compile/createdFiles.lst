@@ -1,0 +1,5 @@
+com\pkb\document\parser\controller\DocumentParserController.class
+com\pkb\document\parser\config\SecurityConfig.class
+com\pkb\document\parser\DocumentParserService.class
+com\pkb\document\parser\DocumentParserService$DocumentParseResult.class
+com\pkb\document\parser\DocumentParserApplication.class

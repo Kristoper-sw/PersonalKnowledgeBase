@@ -1,0 +1,11 @@
+com\pkb\common\core\result\ResultCode.class
+com\pkb\common\client\AIFactoryClient$EmbeddingRequest.class
+com\pkb\common\client\AIFactoryClient$ChatMessage.class
+com\pkb\common\client\AIFactoryClient$ChatResponse.class
+com\pkb\common\client\AIFactoryClient$EmbeddingResponse.class
+com\pkb\common\client\AIFactoryClient$ChatRequest.class
+com\pkb\common\core\exception\GlobalExceptionHandler.class
+com\pkb\common\client\AIFactoryClient.class
+com\pkb\common\core\exception\BusinessException.class
+com\pkb\common\core\result\Result.class
+com\pkb\common\core\util\JwtUtil.class

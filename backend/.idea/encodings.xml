@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/agents/agent-coordinator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/agents/agent-coordinator/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/agents/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/agents/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ai-integration/ai-factory/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ai-integration/ai-factory/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ai-integration/openai-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ai-integration/openai-client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ai-integration/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ai-integration/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-agent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-ai-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-ai-client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-microservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-microservice/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-mybatis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-mybatis/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-rocketmq/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/common-rocketmq/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/embedding-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/embedding-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/retrieval-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/retrieval-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/vector-store/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rag-engine/vector-store/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/chat-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/chat-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/document-analyzer-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/document-analyzer-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/document-parser-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/document-parser-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/embedding-agent-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/embedding-agent-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/knowledge-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/knowledge-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/rag-agent-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/rag-agent-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/user-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/user-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/websocket-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/websocket-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/temporal-workflow/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/temporal-workflow/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

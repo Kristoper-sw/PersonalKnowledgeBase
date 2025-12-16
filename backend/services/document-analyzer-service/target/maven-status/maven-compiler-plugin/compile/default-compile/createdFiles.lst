@@ -1,0 +1,9 @@
+com\pkb\document\analyzer\DocumentAnalyzerService$AnalysisStats$AnalysisStatsBuilder.class
+com\pkb\document\analyzer\DocumentAnalyzerService$AnalysisStats.class
+com\pkb\document\analyzer\controller\DocumentAnalyzerController$BatchAnalyzeRequest.class
+com\pkb\document\analyzer\DocumentAnalyzerService.class
+com\pkb\document\analyzer\controller\DocumentAnalyzerController$AnalyzeRequest.class
+com\pkb\document\analyzer\config\SecurityConfig.class
+com\pkb\document\analyzer\controller\DocumentAnalyzerController.class
+com\pkb\document\analyzer\DocumentAnalyzerService$DocumentAnalysisResult.class
+com\pkb\document\analyzer\DocumentAnalyzerApplication.class

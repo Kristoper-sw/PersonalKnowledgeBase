@@ -1,0 +1,3 @@
+com\pkb\common\mybatis\config\MybatisPlusConfig.class
+com\pkb\common\mybatis\entity\BaseEntity.class
+com\pkb\common\mybatis\config\MybatisPlusConfig$1.class

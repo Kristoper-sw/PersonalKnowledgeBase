@@ -1,0 +1,147 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  main:
+    web-application-type: reactive
+  
+  # Spring Cloud Gateway配置
+  cloud:
+    gateway:
+      routes:
+        # 用户服务路由
+        - id: user-service
+          uri: lb://user-service
+          predicates:
+            - Path=/api/user/**,/api/auth/**
+          filters:
+            - StripPrefix=1
+        
+        # 知识管理服务路由
+        - id: knowledge-service
+          uri: lb://knowledge-service
+          predicates:
+            - Path=/api/knowledge/**
+          filters:
+            - StripPrefix=1
+        
+        # 分布式Agent服务路由
+        - id: document-parser-service
+          uri: lb://document-parser-service
+          predicates:
+            - Path=/api/document-parser/**
+          filters:
+            - StripPrefix=1
+        
+        - id: document-analyzer-service
+          uri: lb://document-analyzer-service
+          predicates:
+            - Path=/api/document-analyzer/**
+          filters:
+            - StripPrefix=1
+        
+        - id: embedding-agent-service
+          uri: lb://embedding-agent-service
+          predicates:
+            - Path=/api/embedding/**
+          filters:
+            - StripPrefix=1
+        
+        - id: rag-agent-service
+          uri: lb://rag-agent-service
+          predicates:
+            - Path=/api/rag/**
+          filters:
+            - StripPrefix=1
+        
+        # 聊天服务路由
+        - id: chat-service
+          uri: lb://chat-service
+          predicates:
+            - Path=/api/chat/**
+          filters:
+            - StripPrefix=1
+        
+        # # 聊天服务流式路由（不剥离前缀）
+        # - id: chat-streaming
+        #   uri: lb://chat-service
+        #   predicates:
+        #     - Path=/api/chat/streaming/**
+        
+        # 健康检查路由（不剥离前缀）
+        - id: chat-health
+          uri: lb://chat-service
+          predicates:
+            - Path=/health/**
+        
+        # WebSocket路由 - 转发到聊天服务
+        - id: websocket
+          uri: lb://chat-service
+          predicates:
+            - Path=/ws/**
+        
+        # 前端静态资源路由（放在最后，避免覆盖API路由）
+        - id: frontend
+          uri: http://localhost:3000
+          predicates:
+            - Path=/,/index.html,/static/**,/assets/**,/favicon.ico
+
+      # 全局过滤器配置
+      default-filters:
+        - name: AddRequestHeader
+          args:
+            name: X-Gateway-Source
+            value: api-gateway
+        # 确保转发所有请求头
+        - name: PreserveHostHeader
+      
+      # CORS配置由CorsConfig类处理
+
+    # Nacos服务发现配置
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+        username: nacos
+        password: nacos
+        namespace: public
+        group: DEFAULT_GROUP
+        metadata:
+          version: 1.0.0
+          region: beijing
+          zone: zone1
+
+  # Redis配置
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+      timeout: 10000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-wait: -1ms
+          max-idle: 8
+          min-idle: 0
+
+# 日志配置
+logging:
+  level:
+    com.pkb.gateway: DEBUG
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.web: DEBUG
+    org.springframework.security: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# 限流配置
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always

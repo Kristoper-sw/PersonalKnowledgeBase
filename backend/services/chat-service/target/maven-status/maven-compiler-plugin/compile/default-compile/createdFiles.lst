@@ -1,0 +1,13 @@
+com\pkb\chat\client\RAGServiceClient.class
+com\pkb\chat\client\RAGServiceClient$RAGResult.class
+com\pkb\chat\entity\ChatMessage.class
+com\pkb\chat\service\ChatService.class
+com\pkb\chat\config\CorsConfig.class
+com\pkb\chat\controller\ChatController.class
+com\pkb\chat\entity\ChatSession.class
+com\pkb\chat\dto\ChatMessageRequest.class
+com\pkb\chat\entity\ChatMessage$Source.class
+com\pkb\chat\client\RAGServiceClient$RAGRequest.class
+com\pkb\chat\controller\StreamingController.class
+com\pkb\chat\ChatServiceApplication.class
+com\pkb\chat\dto\ChatSessionRequest.class

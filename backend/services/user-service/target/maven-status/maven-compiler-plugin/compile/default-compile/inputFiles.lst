@@ -1,0 +1,13 @@
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\config\JwtAuthenticationFilter.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\config\RedisConfig.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\config\SecurityConfig.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\controller\AuthController.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\controller\UserController.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\dto\LoginRequest.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\dto\LoginResponse.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\dto\RegisterRequest.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\entity\User.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\mapper\UserMapper.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\service\impl\UserServiceImpl.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\service\UserService.java
+D:\Code\PersonalKnowledgeBase\backend\services\user-service\src\main\java\com\pkb\user\UserServiceApplication.java

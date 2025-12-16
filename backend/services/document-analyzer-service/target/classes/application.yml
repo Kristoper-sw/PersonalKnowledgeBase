@@ -1,0 +1,48 @@
+server:
+  port: 10002
+
+spring:
+  application:
+    name: document-analyzer-service
+  
+  # Nacos服务发现配置
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+        namespace: public
+        group: DEFAULT_GROUP
+        username: nacos
+        password: nacos
+        metadata:
+          version: 1.0.0
+          region: beijing
+          zone: zone1
+          agent-type: document-analyzer
+          capabilities: ai-analysis,classification,tagging
+
+# AI配置（直接配置AI服务）
+ai:
+  # OpenAI配置
+  openai:
+    api-key: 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
+    base-url: https://api.openai.com
+    timeout: 30000
+    max-retries: 3
+    default-model: gpt-3.5-turbo
+  
+  # 阿里通义千问配置
+  qwen:
+    api-key: sk-ec1815e0ccd0477b97f9cba54583a242
+    base-url: https://dashscope.aliyuncs.com
+    timeout: 30000
+    max-retries: 3
+    default-model: qwen-turbo
+
+# 日志配置
+logging:
+  level:
+    com.pkb.document.analyzer: DEBUG
+    com.pkb.ai: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"

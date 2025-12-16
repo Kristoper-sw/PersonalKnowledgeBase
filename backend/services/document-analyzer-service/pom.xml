@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.pkb</groupId>
+        <artifactId>services</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>document-analyzer-service</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <name>Document Analyzer Service</name>
+    <description>文档分析服务 - 智能分析（解析+分类），一次AI调用</description>
+
+    <dependencies>
+        <!-- 微服务通用依赖 -->
+        <dependency>
+            <groupId>com.pkb</groupId>
+            <artifactId>common-microservice</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+        
+        <!-- AI客户端依赖 -->
+        <dependency>
+            <groupId>com.pkb</groupId>
+            <artifactId>common-ai-client</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+        
+        <!-- Lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+        
+        <!-- FastJSON -->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>fastjson</artifactId>
+            <version>1.2.83</version>
+        </dependency>
+        
+        <!-- Spring Security -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+</project>
